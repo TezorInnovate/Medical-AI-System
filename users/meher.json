@@ -1,0 +1,57 @@
+{
+  "name": "Meher",
+  "age": 45,
+  "gender": "Female",
+  "weight": 74.0,
+  "height": 165.0,
+  "activity_level": "Moderately Active",
+  "goal": "Lose Weight",
+  "existing_conditions": [
+    "None"
+  ],
+  "allergies": "None",
+  "bmi": 27.18,
+  "bmr": 1385.25,
+  "calorie_needs": 1696.59,
+  "hemoglobin": 12.0,
+  "glucose": 76.0,
+  "cholesterol": 230.0,
+  "blood_pressure_systolic": 180.0,
+  "blood_pressure_diastolic": 76.0,
+  "report_anomalies": [
+    "Blood Pressure Systolic is HIGH: 180.0 (Expected: 90 - 130)"
+  ],
+  "recommended_diet": {
+    "total_calories": 1696.59,
+    "protein_g": 106.01,
+    "fat_g": 47.14,
+    "carbs_g": 212.08,
+    "meals": {
+      "breakfast": [
+        "Smoothie",
+        "Toast",
+        "Greek Yogurt"
+      ],
+      "lunch": [
+        "Dal",
+        "Rice",
+        "Cabbage Sabzi"
+      ],
+      "dinner": [
+        "Khichdi",
+        "Curd",
+        "Salad"
+      ],
+      "snacks": [
+        "Nuts",
+        "Fruit Salad"
+      ]
+    }
+  },
+  "health_advisory": "Maintain a balanced intake of macronutrients: 106.01g protein, 47.14g fat, and 212.08g carbohydrates per day.\nBased on your recent lab report, the following anomalies were detected:\n- Blood Pressure Systolic is HIGH: 180.0 (Expected: 90 - 130). Consider lifestyle changes or medications to bring it back to the normal range.\nStay hydrated, engage in regular physical activity, and consult a healthcare provider for further evaluation and guidance.",
+  "precautionary_foods": [
+    "Avoid sugary drinks",
+    "Limit processed foods",
+    "Watch sodium intake"
+  ]
+}

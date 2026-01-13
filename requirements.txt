@@ -1,0 +1,10 @@
+streamlit
+pandas
+fpdf
+scikit-learn
+numpy
+matplotlib
+python-docx
+PyMuPDF
+ollama
+requests

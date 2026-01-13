@@ -1,0 +1,71 @@
+{
+  "name": "Test",
+  "age": 20,
+  "gender": "Male",
+  "weight": 88.0,
+  "height": 182.0,
+  "activity_level": "Moderately Active",
+  "goal": "Maintain Weight",
+  "existing_conditions": [
+    "None"
+  ],
+  "allergies": "none",
+  "bmi": 26.57,
+  "bmr": 1922.5,
+  "calorie_needs": 2225.44,
+  "hemoglobin": 15.6,
+  "tlc": 5930.0,
+  "rbc_count": 0.0,
+  "pcv": 49.0,
+  "mcv": 0.0,
+  "mch": 24.8,
+  "mchc": 0.0,
+  "platelet_count": 0.0,
+  "neutrophils": 0.0,
+  "lymphocytes": 0.0,
+  "eosinophils": 0.0,
+  "monocytes": 0.0,
+  "basophils": 0.0,
+  "glucose": 70.5,
+  "cholesterol": 250.0,
+  "triglycerides": 155.0,
+  "wbc_count": 0.0,
+  "blood_pressure_systolic": 150.0,
+  "blood_pressure_diastolic": 80.0,
+  "recommended_diet": {
+    "total_calories": 2225.44,
+    "protein_g": 139.09,
+    "fat_g": 61.8,
+    "carbs_g": 278.18,
+    "meals": {
+      "breakfast": [
+        "Oatmeal",
+        "Banana",
+        "Boiled Egg"
+      ],
+      "lunch": [
+        "Paneer Curry",
+        "Chapati",
+        "Vegetables"
+      ],
+      "dinner": [
+        "Chapati",
+        "Mixed Veg Curry",
+        "Lentils"
+      ],
+      "snacks": [
+        "Protein Bar",
+        "Green Tea"
+      ]
+    }
+  },
+  "health_advisory": "Maintain a balanced intake of macronutrients: 139.09g protein, 61.8g fat, and 278.18g carbohydrates per day.\nBased on your recent lab report, the following anomalies were detected:\n- Cholesterol is HIGH: 250.0 (Expected: 0 - 200). Consider lifestyle changes or medications to bring it back to the normal range.\nStay hydrated, engage in regular physical activity, and consult a healthcare provider for further evaluation and guidance.",
+  "precautionary_foods": [
+    "Avoid sugary drinks",
+    "Limit processed foods",
+    "Watch sodium intake"
+  ],
+  "report_anomalies": [
+    "Cholesterol is HIGH: 250.0 (Expected: 0 - 200)"
+  ]
+}

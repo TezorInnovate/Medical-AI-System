@@ -1,0 +1,21 @@
+{
+  "hemoglobin": { "min": 13.0, "max": 17.0 },
+  "total_leukocyte_count": { "min": 4000, "max": 11000 },
+  "rbc_count": { "min": 4.5, "max": 5.5 },
+  "packed_cell_volume": { "min": 40, "max": 50 },
+  "mcv": { "min": 83, "max": 101 },
+  "mch": { "min": 27, "max": 32 },
+  "mchc": { "min": 31.5, "max": 34.5 },
+  "platelet_count": { "min": 1.5, "max": 4.1 },
+  "neutrophils": { "min": 40, "max": 80 },
+  "lymphocytes": { "min": 24, "max": 44 },
+  "eosinophils": { "min": 1, "max": 6 },
+  "monocytes": { "min": 0.1, "max": 8.0 },
+  "basophils": { "min": 0, "max": 1 },
+  "glucose": { "min": 70, "max": 110 },
+  "cholesterol": { "min": 0, "max": 200 },
+  "triglycerides": { "min": 0, "max": 150 },
+  "wbc_count": { "min": 4000, "max": 11000 },
+  "blood_pressure_systolic": { "min": 90, "max": 130 },
+  "blood_pressure_diastolic": { "min": 60, "max": 80 }
+}

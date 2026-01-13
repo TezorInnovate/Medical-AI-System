@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Tez",
+    "age": 21,
+    "gender": "Male",
+    "weight": 82.5,
+    "height": 180.0,
+    "activity_level": "Moderately Active",
+    "goal": "Maintain Weight",
+    "existing_conditions": [
+      "None"
+    ],
+    "allergies": ""
+  }
+]

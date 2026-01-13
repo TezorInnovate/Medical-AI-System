@@ -1,0 +1,76 @@
+{
+  "name": "Tez",
+  "age": 21,
+  "gender": "Male",
+  "weight": 82.5,
+  "height": 179.0,
+  "activity_level": "Moderately Active",
+  "goal": "Maintain Weight",
+  "existing_conditions": [
+    "None"
+  ],
+  "allergies": "",
+  "bmi": 25.75,
+  "bmr": 1843.75,
+  "tdee": 2212.5,
+  "recommended_calories": 2212.5,
+  "glucose": 75.0,
+  "cholesterol": 145.0,
+  "recommended_diet": {
+    "total_calories": 2167.54,
+    "protein_g": 135.44,
+    "fat_g": 60.2,
+    "carbs_g": 270.93,
+    "meals": {
+      "breakfast": [
+        "Smoothie",
+        "Toast",
+        "Greek Yogurt"
+      ],
+      "lunch": [
+        "Quinoa",
+        "Chickpeas",
+        "Spinach"
+      ],
+      "dinner": [
+        "Vegetable Soup",
+        "Grilled Fish",
+        "Salad"
+      ],
+      "snacks": [
+        "Nuts",
+        "Fruit Salad"
+      ]
+    }
+  },
+  "health_advisory": "Maintain a balanced intake of macronutrients: 135.44g protein, 60.2g fat, and 270.93g carbohydrates per day.\nBased on your recent lab report, the following anomalies were detected:\n- Hemoglobin is LOW: 12.0 (Expected: 13.0 - 17.0). Please ensure this parameter is improved through appropriate nutrition or medical advice.\n- Triglycerides is HIGH: 250.0 (Expected: 0 - 150). Consider lifestyle changes or medications to bring it back to the normal range.\n- Blood Pressure Systolic is HIGH: 135.0 (Expected: 90 - 130). Consider lifestyle changes or medications to bring it back to the normal range.\n- Hypertension Stage 1: Systolic 130\u2013139 or Diastolic 80\u201389\nStay hydrated, engage in regular physical activity, and consult a healthcare provider for further evaluation and guidance.",
+  "calorie_needs": 2167.54,
+  "hemoglobin": 12.0,
+  "tlc": 5930.0,
+  "rbc_count": 6.27,
+  "pcv": 49.0,
+  "mcv": 78.2,
+  "mch": 24.8,
+  "mchc": 31.8,
+  "platelet_count": 2.5,
+  "neutrophils": 63.0,
+  "lymphocytes": 28.0,
+  "eosinophils": 3.0,
+  "monocytes": 6.0,
+  "basophils": 0.0,
+  "triglycerides": 250.0,
+  "wbc_count": 0.0,
+  "blood_pressure_systolic": 135.0,
+  "blood_pressure_diastolic": 72.0,
+  "report_anomalies": [
+    "Hemoglobin is LOW: 12.0 (Expected: 13.0 - 17.0)",
+    "Triglycerides is HIGH: 250.0 (Expected: 0 - 150)",
+    "Blood Pressure Systolic is HIGH: 135.0 (Expected: 90 - 130)",
+    "Hypertension Stage 1: Systolic 130\u2013139 or Diastolic 80\u201389"
+  ],
+  "precautionary_foods": [
+    "Avoid sugary drinks",
+    "Limit processed foods",
+    "Watch sodium intake"
+  ]
+}
